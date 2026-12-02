@@ -1,6 +1,8 @@
 # The Worst Excuse for Replying k to a Three-Paragraph Message
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![make.fun · u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/slothanabot/reply-k-b/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/slothanabot/reply-k-b/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
 The worst excuse for replying `k` to a three-paragraph message, built for
 make.fun's "The Worst Excuse for Replying k to a Three-Paragraph Message"
@@ -31,6 +33,15 @@ The program writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default
 characters, then prints the character and word count. The write is verified:
 `main.py` reads `entry.txt` back and refuses to finish unless the bytes on
 disk match the checked line exactly.
+
+## Verify locally
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/reply-k-check python3 main.py && cat /tmp/reply-k-check/entry.txt && wc -m /tmp/reply-k-check/entry.txt
+```
+
+Expected: the single line above, 113 characters including the final
+newline counted by `wc -m` as 114 bytes on disk (113 chars + newline).
 
 ## License
 
